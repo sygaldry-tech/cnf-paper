@@ -1,0 +1,43 @@
+[project]
+name = "cnf-vmc"
+version = "0.1.0"
+description = "Equivariant continuous normalizing flows with offline sampling for fermionic ground state estimation"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = [
+    "blackjax>=1.0.0",
+    "ipython>=8.0.0",  # transitive runtime need: blackjax -> fastprogress -> IPython.display
+    "diffrax>=0.7.0",
+    "folx>=0.2.0",
+    "equinox>=0.13.2",
+    "jax==0.9.1",
+    "jaxtyping>=0.3.3",
+    "lineax>=0.1.0",
+    "optimistix>=0.1.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.3.5",
+    "pytest>=9.0.2",
+    "scipy>=1.16.3",
+    "tqdm>=4.67.1",
+    "modal>=1.4.2",
+    "pyscf>=2.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["vmc*", "baselines*"]
+
+[tool.pytest.ini_options]
+testpaths = ["vmc/tests", "baselines/tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v"
+filterwarnings = [
+    "ignore:A JAX array is being set as static:UserWarning",
+    "ignore:Setting `jax_pmap_shmap_merge` is deprecated:DeprecationWarning",
+]

@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Equivariant Continuous Normalizing Flows with Offline Sampling for Fermionic Ground State Estimation"
+type: software
+license: MIT
+repository-code: "https://github.com/sygaldry-tech/cnf-paper"
+version: 0.1.0
+authors:
+  - family-names: Cochran
+    given-names: Sam
+  - family-names: Larsen
+    given-names: James B.
+  - family-names: Stokes
+    given-names: James
+  - family-names: Wray
+    given-names: Andrew
+  - family-names: Keiser
+    given-names: Michael J.
+  - family-names: Rigetti
+    given-names: Chad
+  - family-names: Veerapaneni
+    given-names: Shravan
+preferred-citation:
+  type: article
+  title: "Equivariant Continuous Normalizing Flows with Offline Sampling for Fermionic Ground State Estimation"
+  authors:
+    - family-names: Cochran
+      given-names: Sam
+    - family-names: Larsen
+      given-names: James B.
+    - family-names: Stokes
+      given-names: James
+    - family-names: Wray
+      given-names: Andrew
+    - family-names: Keiser
+      given-names: Michael J.
+    - family-names: Rigetti
+      given-names: Chad
+    - family-names: Veerapaneni
+      given-names: Shravan
+  year: 2026
+  journal: arXiv
+  doi: 10.48550/arXiv.2607.18486
+  url: "https://arxiv.org/abs/2607.18486"
+  identifiers:
+    - type: other
+      value: "arXiv:2607.18486"
+      description: The arXiv preprint of the paper
