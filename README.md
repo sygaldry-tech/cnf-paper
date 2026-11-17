@@ -2,6 +2,8 @@
 
 Code for the paper [Equivariant Continuous Normalizing Flows with Offline Sampling for Fermionic Ground State Estimation](https://arxiv.org/abs/2607.18486).
 
+The data and results from the paper are available on [Zenodo](https://doi.org/10.5281/zenodo.23148849).
+
 ## Overview
 
 A continuous normalizing flow (CNF) framework for fermionic variational Monte Carlo (VMC). A fixed antisymmetric base wavefunction is transformed through a permutation-equivariant neural ODE. Markov chain Monte Carlo (MCMC) is run once, offline, on the fixed base; pushing the cached base samples through the flow then gives exact, independent samples from the flow's Born distribution at every training iteration.

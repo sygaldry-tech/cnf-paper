@@ -4,6 +4,8 @@ The script defaults run a reduced version of the paper's experiments: the
 Jastrow-Slater PDSG flow at N = 2 on a local CPU, and every model at N = 4 on
 Modal. The full runs are described at the end.
 
+The data and results from the paper are available on [Zenodo](https://doi.org/10.5281/zenodo.23148849).
+
 ## Setup
 
 Use a fresh clone and a dedicated Modal environment, so that no existing sample
